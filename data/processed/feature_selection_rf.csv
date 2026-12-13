@@ -1,0 +1,16 @@
+feature,rf_importance
+num__PageValues,0.32204144963413234
+num__ExitRates,0.06542363433238994
+num__ProductRelated_Duration,0.05115708037680826
+num__TotalBrowsingDuration,0.05015319660111119
+num__AverageDurationPerPage,0.04413703112339464
+num__TotalPagesViewed,0.04366559461229759
+num__BounceRates,0.04170043618628387
+num__ProductRelated,0.03866858947309127
+num__Administrative_Duration,0.03285390291765029
+num__ProductPageRatio,0.03225808394893108
+num__AdministrativePageRatio,0.030792584750610297
+cat__Month_Nov,0.022897062239228144
+num__Administrative,0.021827077902423463
+num__InformationalPageRatio,0.013123673925930154
+num__Informational_Duration,0.012783468062785484

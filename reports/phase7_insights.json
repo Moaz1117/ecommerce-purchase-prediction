@@ -1,0 +1,98 @@
+{
+  "test_metrics": {
+    "accuracy": 0.8909,
+    "precision": 0.6281,
+    "recall": 0.7251,
+    "f1": 0.6731,
+    "roc_auc": 0.9308,
+    "pr_auc": 0.7416,
+    "tn": 1920,
+    "fp": 164,
+    "fn": 105,
+    "tp": 277
+  },
+  "top_permutation_features": [
+    {
+      "feature": "PageValues",
+      "importance_mean": 0.540079,
+      "importance_std": 0.007652
+    },
+    {
+      "feature": "Month",
+      "importance_mean": 0.058512,
+      "importance_std": 0.004648
+    },
+    {
+      "feature": "ExitRates",
+      "importance_mean": 0.032256,
+      "importance_std": 0.008562
+    },
+    {
+      "feature": "BounceRates",
+      "importance_mean": 0.025293,
+      "importance_std": 0.010481
+    },
+    {
+      "feature": "Administrative",
+      "importance_mean": 0.009461,
+      "importance_std": 0.005258
+    },
+    {
+      "feature": "AdministrativePageRatio",
+      "importance_mean": 0.008516,
+      "importance_std": 0.003656
+    },
+    {
+      "feature": "TotalPagesViewed",
+      "importance_mean": 0.005783,
+      "importance_std": 0.004486
+    },
+    {
+      "feature": "AverageDurationPerPage",
+      "importance_mean": 0.005647,
+      "importance_std": 0.007333
+    },
+    {
+      "feature": "VisitorType",
+      "importance_mean": 0.00461,
+      "importance_std": 0.001369
+    },
+    {
+      "feature": "TrafficType",
+      "importance_mean": 0.003676,
+      "importance_std": 0.002889
+    }
+  ],
+  "business_insights": [
+    {
+      "title": "1. PageValues Is the Strongest Indicator of Purchase Intent",
+      "evidence": "Across all 12,330 sessions (overall conversion 15.47%), PageValues ranks #1 in Mutual Information, Random Forest importance, and permutation importance (['PageValues', 'Month']). Non-purchasing sessions have a mean PageValues of 1.98 (median 0.0), whereas purchasing sessions average 27.26.",
+      "action": "Prioritize real-time conversion nudges, checkout assistance, and dynamic product recommendations on sessions accumulating positive PageValues rather than applying blanket site-wide promotions."
+    },
+    {
+      "title": "2. High-Exit and High-Bounce Sessions Rarely Convert",
+      "evidence": "ExitRates and BounceRates rank among the top predictors across feature selection and permutation tests, and K-Means Cluster 1 ('Casual Browsers', 8.33% of sessions) exhibits high BounceRates and ExitRates with near-zero conversion.",
+      "action": "Audit landing and exit pages with high bounce/exit rates for slow load times, unclear pricing/shipping details, or mismatched ad intent, and avoid spending expensive retargeting incentives on instant-bounce sessions."
+    },
+    {
+      "title": "3. Deep Product Browsing Drives Higher Conversion Than Casual Browsing",
+      "evidence": "In K-Means clustering (K=3), 'Engaged Shoppers' (high ProductRelated count and duration, low bounce/exit) convert at a substantially higher rate than 'Product Researchers' and 'Casual Browsers'. Engineered duration/page features (TotalBrowsingDuration, TotalPagesViewed, AverageDurationPerPage) consistently place in top feature selection rankings.",
+      "action": "Surface side-by-side product comparisons, clear size/spec guides, and stock/delivery reassurance for shoppers viewing multiple product pages with sustained dwell time."
+    },
+    {
+      "title": "4. Visitor Type Shapes Volume vs. Conversion Efficiency",
+      "evidence": "VisitorType conversion rates vary across segments ({'New_Visitor': 24.91, 'Other': 18.82, 'Returning_Visitor': 13.93}). Returning visitors drive the bulk of traffic volume while new or other visitors exhibit distinct conversion behavior.",
+      "action": "Tailor onboarding and trust signals (easy returns, social proof, first-order clarity) for new visitors while using saved preferences and relevant replenishment/catalog prompts for returning visitors."
+    },
+    {
+      "title": "5. Strong Monthly Seasonality Requires Time-Aware Campaigns",
+      "evidence": "Purchase conversion rates fluctuate notably by month ({'Aug': 17.55, 'Dec': 12.51, 'Feb': 1.63, 'Jul': 15.28, 'June': 10.07, 'Mar': 10.07, 'May': 10.85, 'Nov': 25.35, 'Oct': 20.95, 'Sep': 19.2}), with peak shopping months converting much more strongly than quieter months.",
+      "action": "Scale inventory readiness, customer support capacity, and high-intent ad bidding ahead of peak conversion months while testing lower-cost engagement experiments during off-peak months."
+    },
+    {
+      "title": "6. Tuned Ensemble Detection Balances Missed Buyers vs. False Alarms",
+      "evidence": "The tuned best model achieves ROC-AUC 0.9308, PR-AUC 0.7416, F1 0.6731, Precision 0.6281, and Recall 0.7251 on the test set (TP=277, FP=164, FN=105, TN=1920), outperforming the baseline on F1 and PR-AUC while keeping false alarms much lower than the baseline.",
+      "action": "Use predicted purchase probabilities to tier interventions\u2014for example, low-cost UX prompts at moderate probability thresholds and higher-value retention offers only for high-confidence scores."
+    }
+  ]
+}

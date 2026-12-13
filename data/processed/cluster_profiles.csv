@@ -1,0 +1,4 @@
+cluster,sessions,share_pct,conversion_rate_pct,PageValues,BounceRates,ExitRates,ProductRelated,ProductRelated_Duration,TotalPagesViewed,TotalBrowsingDuration,AverageDurationPerPage,segment_name
+0,9956,80.75,15.09,6.09,0.0093,0.032,23.23,848.52,25.43,922.27,39.72,Product Researchers
+1,1027,8.33,0.58,0.0,0.1682,0.1819,2.9,39.4,2.96,40.34,7.02,Casual Browsers
+2,1347,10.92,29.7,8.89,0.0062,0.0191,116.54,4634.65,126.06,5144.15,46.99,Engaged Shoppers

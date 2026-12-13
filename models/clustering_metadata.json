@@ -1,0 +1,100 @@
+{
+  "optimal_k": 3,
+  "features": [
+    "Administrative",
+    "Administrative_Duration",
+    "Informational",
+    "Informational_Duration",
+    "ProductRelated",
+    "ProductRelated_Duration",
+    "BounceRates",
+    "ExitRates",
+    "PageValues",
+    "TotalPagesViewed",
+    "TotalBrowsingDuration",
+    "AverageDurationPerPage"
+  ],
+  "pca_explained_variance_ratio": [
+    0.4111,
+    0.1488
+  ],
+  "k_evaluation": [
+    {
+      "k": 2,
+      "inertia": 114376.45,
+      "silhouette_score": 0.5022
+    },
+    {
+      "k": 3,
+      "inertia": 93785.43,
+      "silhouette_score": 0.4557
+    },
+    {
+      "k": 4,
+      "inertia": 82419.09,
+      "silhouette_score": 0.4189
+    },
+    {
+      "k": 5,
+      "inertia": 75352.52,
+      "silhouette_score": 0.4158
+    },
+    {
+      "k": 6,
+      "inertia": 68492.87,
+      "silhouette_score": 0.3934
+    },
+    {
+      "k": 7,
+      "inertia": 63210.52,
+      "silhouette_score": 0.3684
+    }
+  ],
+  "cluster_profiles": [
+    {
+      "cluster": 0,
+      "sessions": 9956,
+      "share_pct": 80.75,
+      "conversion_rate_pct": 15.09,
+      "PageValues": 6.09,
+      "BounceRates": 0.0093,
+      "ExitRates": 0.032,
+      "ProductRelated": 23.23,
+      "ProductRelated_Duration": 848.52,
+      "TotalPagesViewed": 25.43,
+      "TotalBrowsingDuration": 922.27,
+      "AverageDurationPerPage": 39.72,
+      "segment_name": "Product Researchers"
+    },
+    {
+      "cluster": 1,
+      "sessions": 1027,
+      "share_pct": 8.33,
+      "conversion_rate_pct": 0.58,
+      "PageValues": 0.0,
+      "BounceRates": 0.1682,
+      "ExitRates": 0.1819,
+      "ProductRelated": 2.9,
+      "ProductRelated_Duration": 39.4,
+      "TotalPagesViewed": 2.96,
+      "TotalBrowsingDuration": 40.34,
+      "AverageDurationPerPage": 7.02,
+      "segment_name": "Casual Browsers"
+    },
+    {
+      "cluster": 2,
+      "sessions": 1347,
+      "share_pct": 10.92,
+      "conversion_rate_pct": 29.7,
+      "PageValues": 8.89,
+      "BounceRates": 0.0062,
+      "ExitRates": 0.0191,
+      "ProductRelated": 116.54,
+      "ProductRelated_Duration": 4634.65,
+      "TotalPagesViewed": 126.06,
+      "TotalBrowsingDuration": 5144.15,
+      "AverageDurationPerPage": 46.99,
+      "segment_name": "Engaged Shoppers"
+    }
+  ]
+}

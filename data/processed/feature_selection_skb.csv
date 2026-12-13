@@ -1,0 +1,16 @@
+feature,f_score,selected_top_k
+num__PageValues,3345.118895437581,True
+num__ExitRates,467.1907093982852,True
+num__TotalPagesViewed,264.5774146496147,True
+num__ProductRelated,244.68375065546425,True
+num__BounceRates,240.24005808985711,True
+num__TotalBrowsingDuration,228.1706038809557,True
+num__ProductRelated_Duration,214.71951852032723,True
+cat__Month_Nov,212.26792851252682,True
+num__Administrative,204.97182085593116,True
+cat__TrafficType_2,161.77460655942912,True
+cat__VisitorType_New_Visitor,103.14567475250881,True
+cat__VisitorType_Returning_Visitor,101.08223346405224,True
+num__Administrative_Duration,98.08442798615502,True
+num__Informational,94.40039760213278,True
+num__SpecialDay,76.70530242949349,True

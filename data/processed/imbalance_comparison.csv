@@ -1,0 +1,7 @@
+variant,cv_pr_auc_mean,cv_f1_mean
+LogReg (Unweighted),0.6452,0.5121
+LogReg (class_weight='balanced'),0.6568,0.6156
+RandomForest (Unweighted),0.7416,0.6237
+RandomForest (class_weight='balanced'),0.7314,0.6096
+XGBoost (scale_pos_weight=1.0),0.7225,0.6422
+XGBoost (scale_pos_weight=5.46),0.7261,0.6587

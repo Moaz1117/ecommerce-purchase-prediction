@@ -1,0 +1,70 @@
+{
+  "best_model_name": "XGBoost Classifier",
+  "selection_rule": "0.5 * test_f1 + 0.5 * test_pr_auc",
+  "metrics": [
+    {
+      "model": "Logistic Regression (Baseline)",
+      "cv_best_pr_auc": 0.6577,
+      "test_accuracy": 0.85,
+      "test_precision": 0.5106,
+      "test_recall": 0.7592,
+      "test_f1": 0.6105,
+      "test_roc_auc": 0.8989,
+      "test_pr_auc": 0.6284,
+      "tn": 1806,
+      "fp": 278,
+      "fn": 92,
+      "tp": 290,
+      "best_params": {
+        "classifier__solver": "liblinear",
+        "classifier__C": 0.1
+      },
+      "selection_score": 0.6195
+    },
+    {
+      "model": "Random Forest",
+      "cv_best_pr_auc": 0.7331,
+      "test_accuracy": 0.8978,
+      "test_precision": 0.6901,
+      "test_recall": 0.6178,
+      "test_f1": 0.6519,
+      "test_roc_auc": 0.9205,
+      "test_pr_auc": 0.7228,
+      "tn": 1978,
+      "fp": 106,
+      "fn": 146,
+      "tp": 236,
+      "best_params": {
+        "classifier__n_estimators": 150,
+        "classifier__min_samples_split": 2,
+        "classifier__min_samples_leaf": 2,
+        "classifier__max_features": "sqrt",
+        "classifier__max_depth": null
+      },
+      "selection_score": 0.6874
+    },
+    {
+      "model": "XGBoost Classifier",
+      "cv_best_pr_auc": 0.7544,
+      "test_accuracy": 0.8909,
+      "test_precision": 0.6281,
+      "test_recall": 0.7251,
+      "test_f1": 0.6731,
+      "test_roc_auc": 0.9308,
+      "test_pr_auc": 0.7416,
+      "tn": 1920,
+      "fp": 164,
+      "fn": 105,
+      "tp": 277,
+      "best_params": {
+        "classifier__subsample": 0.7,
+        "classifier__scale_pos_weight": 2.73,
+        "classifier__n_estimators": 300,
+        "classifier__max_depth": 7,
+        "classifier__learning_rate": 0.01,
+        "classifier__colsample_bytree": 1.0
+      },
+      "selection_score": 0.7074
+    }
+  ]
+}

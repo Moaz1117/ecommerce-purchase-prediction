@@ -1,0 +1,4 @@
+model,cv_best_pr_auc,test_accuracy,test_precision,test_recall,test_f1,test_roc_auc,test_pr_auc,tn,fp,fn,tp,best_params,selection_score
+Logistic Regression (Baseline),0.6577,0.85,0.5106,0.7592,0.6105,0.8989,0.6284,1806,278,92,290,"{'classifier__solver': 'liblinear', 'classifier__C': 0.1}",0.6195
+Random Forest,0.7331,0.8978,0.6901,0.6178,0.6519,0.9205,0.7228,1978,106,146,236,"{'classifier__n_estimators': 150, 'classifier__min_samples_split': 2, 'classifier__min_samples_leaf': 2, 'classifier__max_features': 'sqrt', 'classifier__max_depth': None}",0.6874
+XGBoost Classifier,0.7544,0.8909,0.6281,0.7251,0.6731,0.9308,0.7416,1920,164,105,277,"{'classifier__subsample': 0.7, 'classifier__scale_pos_weight': 2.73, 'classifier__n_estimators': 300, 'classifier__max_depth': 7, 'classifier__learning_rate': 0.01, 'classifier__colsample_bytree': 1.0}",0.7074

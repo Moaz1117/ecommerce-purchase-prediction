@@ -1,0 +1,16 @@
+feature,mi_score
+num__PageValues,0.17147707550325553
+num__ExitRates,0.04079304757059932
+num__ProductRelated_Duration,0.03831482714297785
+num__TotalBrowsingDuration,0.03478814573389455
+num__BounceRates,0.030116294712884795
+num__TotalPagesViewed,0.02763062447933251
+num__ProductRelated,0.027455121194316368
+num__AdministrativePageRatio,0.020976858922587827
+num__Administrative_Duration,0.01984392224718068
+num__ProductPageRatio,0.019355207151019238
+num__AverageDurationPerPage,0.019005984376728735
+num__Administrative,0.017065046265156925
+cat__Month_Nov,0.012330596730146803
+cat__VisitorType_New_Visitor,0.009738599084527788
+cat__TrafficType_2,0.008921941804449496
